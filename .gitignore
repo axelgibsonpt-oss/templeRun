@@ -12,6 +12,9 @@ dist
 dist-ssr
 *.local
 
+# Local per-machine Git identity for this repo (see .git/config include)
+.gitconfig
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
