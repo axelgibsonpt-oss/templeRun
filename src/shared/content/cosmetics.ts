@@ -1,0 +1,128 @@
+import { CosmeticDef } from '../types';
+
+export const COSMETICS: CosmeticDef[] = [
+  // Outfits
+  {
+    cosmeticId: 'cos_jedi_robes',
+    name: 'Classic Space Monk Robes',
+    slot: 'outfit',
+    characterCompatibility: 'all',
+    color: '#8B6914',
+    price: 200,
+    rarity: 'common',
+  },
+  {
+    cosmeticId: 'cos_clone_armor',
+    name: 'Definitely-Not-Stormtrooper Armor',
+    slot: 'outfit',
+    characterCompatibility: 'all',
+    color: '#FFFFFF',
+    price: 400,
+    rarity: 'rare',
+  },
+  {
+    cosmeticId: 'cos_bounty_gear',
+    name: 'Bounty Hunter Chic',
+    slot: 'outfit',
+    characterCompatibility: 'all',
+    color: '#556B2F',
+    price: 600,
+    rarity: 'rare',
+  },
+  {
+    cosmeticId: 'cos_sith_drip',
+    name: 'Dark Side Drip',
+    slot: 'outfit',
+    characterCompatibility: 'all',
+    color: '#1A0A00',
+    price: 1000,
+    rarity: 'epic',
+  },
+  // Helmets
+  {
+    cosmeticId: 'cos_pilot_helmet',
+    name: 'Pod Racer Bucket',
+    slot: 'helmet',
+    characterCompatibility: 'all',
+    color: '#DAA520',
+    price: 300,
+    rarity: 'common',
+  },
+  {
+    cosmeticId: 'cos_mando_helmet',
+    name: 'The Beskar Bucket',
+    slot: 'helmet',
+    characterCompatibility: 'all',
+    color: '#C0C0C0',
+    price: 800,
+    rarity: 'epic',
+  },
+  // Visors
+  {
+    cosmeticId: 'cos_holo_visor',
+    name: 'Holographic Visor',
+    slot: 'visor',
+    characterCompatibility: 'all',
+    color: '#00FFFF',
+    price: 250,
+    rarity: 'common',
+  },
+  {
+    cosmeticId: 'cos_sith_eyes',
+    name: 'Sith Contact Lenses',
+    slot: 'visor',
+    characterCompatibility: 'all',
+    color: '#FF4500',
+    price: 500,
+    rarity: 'rare',
+  },
+  // Trails
+  {
+    cosmeticId: 'cos_dust_trail',
+    name: 'Desert Dust Cloud',
+    slot: 'trail',
+    characterCompatibility: 'all',
+    color: '#C4A265',
+    price: 150,
+    rarity: 'common',
+  },
+  {
+    cosmeticId: 'cos_force_trail',
+    name: 'Force Ghost Trail',
+    slot: 'trail',
+    characterCompatibility: 'all',
+    color: '#87CEEB',
+    price: 700,
+    rarity: 'epic',
+  },
+  {
+    cosmeticId: 'cos_flame_trail',
+    name: 'Jetpack Exhaust',
+    slot: 'trail',
+    characterCompatibility: 'all',
+    color: '#FF6600',
+    price: 450,
+    rarity: 'rare',
+  },
+  // Accessories
+  {
+    cosmeticId: 'cos_baby_yoda',
+    name: 'Tiny Green Companion',
+    slot: 'accessory',
+    characterCompatibility: 'all',
+    color: '#7BC950',
+    price: 1500,
+    rarity: 'legendary',
+  },
+  {
+    cosmeticId: 'cos_droid_buddy',
+    name: 'Beeping Trash Can Droid',
+    slot: 'accessory',
+    characterCompatibility: 'all',
+    color: '#4682B4',
+    price: 800,
+    rarity: 'epic',
+  },
+];
+
+export const COSMETIC_MAP = new Map(COSMETICS.map(c => [c.cosmeticId, c]));
